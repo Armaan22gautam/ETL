@@ -1,0 +1,42 @@
+product_id,product_name,category,price
+PROD0001,Smartphone,Electronics,1031.94
+PROD0002,Laptop,Electronics,1092.02
+PROD0003,Wireless Headphones,Electronics,1006.86
+PROD0004,Smartwatch,Electronics,208.96
+PROD0005,Bluetooth Speaker,Electronics,906.5
+PROD0006,Tablet,Electronics,1126.49
+PROD0007,LED TV,Electronics,538.44
+PROD0008,T-Shirt,Apparel,421.25
+PROD0009,Jeans,Apparel,269.17
+PROD0010,Hoodie,Apparel,567.24
+PROD0011,Sneakers,Apparel,623.34
+PROD0012,Running Shoes,Apparel,654.11
+PROD0013,Socks,Apparel,150.11
+PROD0014,Jacket,Apparel,50.1
+PROD0015,Cap,Apparel,402.19
+PROD0016,Air Fryer,Home & Kitchen,684.73
+PROD0017,Blender,Home & Kitchen,868.06
+PROD0018,Coffee Maker,Home & Kitchen,113.71
+PROD0019,Toaster,Home & Kitchen,942.95
+PROD0020,Vacuum Cleaner,Home & Kitchen,363.26
+PROD0021,Microwave,Home & Kitchen,1169.36
+PROD0022,Dinnerware Set,Home & Kitchen,921.78
+PROD0023,Mystery Novel,Books,130.89
+PROD0024,Sci-Fi Novel,Books,1093.05
+PROD0025,Biography,Books,1126.2
+PROD0026,Self-Help Book,Books,686.96
+PROD0027,History Book,Books,313.67
+PROD0028,Cookbook,Books,562.18
+PROD0029,Moisturizer,Beauty,917.13
+PROD0030,Sunscreen,Beauty,213.22
+PROD0031,Shampoo,Beauty,712.11
+PROD0032,Lipstick,Beauty,1134.84
+PROD0033,Perfume,Beauty,740.16
+PROD0034,Face Wash,Beauty,855.41
+PROD0032,Lipstick,Beauty,1134.84
+PROD0010,Hoodie,Apparel,567.24
+PROD0029,Moisturizer,Beauty,917.13
+PROD0035,Mystery Box,,19.99
+,Broken Toy,Toys,4.99
+PROD0036,Defective Cable,Electronics,-10.0
+PROD0037,Sample Item,Beauty,

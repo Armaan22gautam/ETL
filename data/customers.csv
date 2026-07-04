@@ -1,0 +1,209 @@
+customer_id,customer_name,city,state
+CUST0001,John Anderson,San Diego,CA
+CUST0002,John Wilson,Jacksonville,FL
+CUST0003,Richard Smith,Jacksonville,FL
+CUST0004,William Garcia,Jacksonville,FL
+CUST0005,Michael Garcia,Columbus,OH
+CUST0006,Patricia Johnson,Charlotte,NC
+CUST0007,Richard Brown,Denver,CO
+CUST0008,David Anderson,San Francisco,CA
+CUST0009,Barbara Garcia,Phoenix,AZ
+CUST0010,Robert Williams,Columbus,OH
+CUST0011,Jessica Garcia,Philadelphia,PA
+CUST0012,William Martinez,Seattle,WA
+CUST0013,Joseph Johnson,Chicago,IL
+CUST0014,Jessica Lopez,San Antonio,TX
+CUST0015,Robert Thomas,New York,NY
+CUST0016,Robert Johnson,Dallas,TX
+CUST0017,Jessica Garcia,San Francisco,CA
+CUST0018,John Davis,Dallas,TX
+CUST0019,Michael Davis,Jacksonville,FL
+CUST0020,Michael Jones,Columbus,OH
+CUST0021,Patricia Davis,San Jose,CA
+CUST0022,Michael Rodriguez,Columbus,OH
+CUST0023,Jennifer Jones,Austin,TX
+CUST0024,Richard Brown,Phoenix,AZ
+CUST0025,Barbara Miller,Los Angeles,CA
+CUST0026,Elizabeth Gonzalez,Philadelphia,PA
+CUST0027,Michael Thomas,Seattle,WA
+CUST0028,Patricia Rodriguez,Denver,CO
+CUST0029,Patricia Miller,San Diego,CA
+CUST0030,Jessica Thomas,Houston,TX
+CUST0031,Jessica Thomas,Columbus,OH
+CUST0032,Richard Brown,Jacksonville,FL
+CUST0033,Susan Rodriguez,Los Angeles,CA
+CUST0034,Robert Hernandez,New York,NY
+CUST0035,Mary Hernandez,New York,NY
+CUST0036,Joseph Davis,Chicago,IL
+CUST0037,Michael Rodriguez,Chicago,IL
+CUST0038,Mary Rodriguez,New York,NY
+CUST0039,David Brown,Phoenix,AZ
+CUST0040,Michael Jones,Austin,TX
+CUST0041,Patricia Miller,Charlotte,NC
+CUST0042,Jennifer Rodriguez,Indianapolis,IN
+CUST0043,Elizabeth Lopez,Austin,TX
+CUST0044,William Miller,Houston,TX
+CUST0045,Mary Martinez,Los Angeles,CA
+CUST0046,Jennifer Martinez,Seattle,WA
+CUST0047,John Smith,Columbus,OH
+CUST0048,Joseph Garcia,Chicago,IL
+CUST0049,Linda Williams,Chicago,IL
+CUST0050,Elizabeth Hernandez,San Jose,CA
+CUST0051,Barbara Johnson,Los Angeles,CA
+CUST0052,Jennifer Hernandez,Phoenix,AZ
+CUST0053,John Wilson,Seattle,WA
+CUST0054,David Garcia,Columbus,OH
+CUST0055,Barbara Rodriguez,Phoenix,AZ
+CUST0056,Michael Gonzalez,Indianapolis,IN
+CUST0057,Jessica Wilson,Columbus,OH
+CUST0058,John Garcia,Chicago,IL
+CUST0059,Elizabeth Miller,Dallas,TX
+CUST0060,Michael Garcia,Columbus,OH
+CUST0061,Richard Hernandez,Charlotte,NC
+CUST0062,William Johnson,Denver,CO
+CUST0063,Susan Thomas,Philadelphia,PA
+CUST0064,Elizabeth Garcia,San Diego,CA
+CUST0065,Jennifer Gonzalez,Los Angeles,CA
+CUST0066,Patricia Rodriguez,Philadelphia,PA
+CUST0067,Joseph Miller,San Diego,CA
+CUST0068,Robert Anderson,Jacksonville,FL
+CUST0069,William Martinez,San Francisco,CA
+CUST0070,Barbara Davis,Charlotte,NC
+CUST0071,David Lopez,Dallas,TX
+CUST0072,Joseph Brown,Chicago,IL
+CUST0073,William Williams,Philadelphia,PA
+CUST0074,Mary Lopez,Houston,TX
+CUST0075,John Rodriguez,Houston,TX
+CUST0076,Richard Davis,Denver,CO
+CUST0077,David Jones,Phoenix,AZ
+CUST0078,Mary Lopez,Seattle,WA
+CUST0079,James Thomas,Dallas,TX
+CUST0080,David Thomas,Indianapolis,IN
+CUST0081,Barbara Garcia,Houston,TX
+CUST0082,Linda Garcia,San Diego,CA
+CUST0083,Robert Williams,San Francisco,CA
+CUST0084,Michael Brown,Charlotte,NC
+CUST0085,Jessica Smith,San Francisco,CA
+CUST0086,Patricia Garcia,Philadelphia,PA
+CUST0087,Elizabeth Brown,Chicago,IL
+CUST0088,Mary Thomas,San Francisco,CA
+CUST0089,James Smith,Charlotte,NC
+CUST0090,William Lopez,Jacksonville,FL
+CUST0091,Susan Thomas,Austin,TX
+CUST0092,Michael Williams,Seattle,WA
+CUST0093,Elizabeth Davis,Los Angeles,CA
+CUST0094,William Martinez,Philadelphia,PA
+CUST0095,Jessica Gonzalez,Philadelphia,PA
+CUST0096,William Thomas,Austin,TX
+CUST0097,Richard Hernandez,Houston,TX
+CUST0098,Jennifer Garcia,Denver,CO
+CUST0099,David Gonzalez,Houston,TX
+CUST0100,Robert Jones,Phoenix,AZ
+CUST0101,Mary Smith,San Jose,CA
+CUST0102,Linda Hernandez,New York,NY
+CUST0103,David Hernandez,Dallas,TX
+CUST0104,Jessica Rodriguez,Columbus,OH
+CUST0105,Linda Wilson,Indianapolis,IN
+CUST0106,John Rodriguez,Philadelphia,PA
+CUST0107,Mary Gonzalez,Denver,CO
+CUST0108,Patricia Martinez,Chicago,IL
+CUST0109,Richard Garcia,Dallas,TX
+CUST0110,James Thomas,Dallas,TX
+CUST0111,Elizabeth Brown,Philadelphia,PA
+CUST0112,Robert Martinez,New York,NY
+CUST0113,Jennifer Wilson,Indianapolis,IN
+CUST0114,Mary Smith,San Francisco,CA
+CUST0115,Linda Davis,Chicago,IL
+CUST0116,Linda Lopez,Columbus,OH
+CUST0117,Elizabeth Anderson,Chicago,IL
+CUST0118,Robert Lopez,Denver,CO
+CUST0119,Jessica Smith,New York,NY
+CUST0120,Jessica Wilson,Austin,TX
+CUST0121,Jessica Smith,Phoenix,AZ
+CUST0122,Richard Brown,Los Angeles,CA
+CUST0123,William Smith,Columbus,OH
+CUST0124,Jessica Williams,Los Angeles,CA
+CUST0125,Richard Anderson,San Antonio,TX
+CUST0126,Jennifer Gonzalez,San Jose,CA
+CUST0127,Patricia Garcia,Philadelphia,PA
+CUST0128,William Gonzalez,San Diego,CA
+CUST0129,Robert Gonzalez,New York,NY
+CUST0130,James Hernandez,Houston,TX
+CUST0131,Michael Thomas,Jacksonville,FL
+CUST0132,Jennifer Davis,Los Angeles,CA
+CUST0133,Michael Jones,Chicago,IL
+CUST0134,William Gonzalez,Dallas,TX
+CUST0135,Robert Lopez,Phoenix,AZ
+CUST0136,Mary Miller,Seattle,WA
+CUST0137,Barbara Garcia,San Jose,CA
+CUST0138,Jessica Brown,Charlotte,NC
+CUST0139,Patricia Garcia,Seattle,WA
+CUST0140,John Gonzalez,Jacksonville,FL
+CUST0141,Michael Davis,Columbus,OH
+CUST0142,Barbara Davis,Austin,TX
+CUST0143,Joseph Miller,New York,NY
+CUST0144,Robert Garcia,Indianapolis,IN
+CUST0145,Elizabeth Brown,San Antonio,TX
+CUST0146,Robert Wilson,Phoenix,AZ
+CUST0147,John Rodriguez,San Antonio,TX
+CUST0148,Patricia Rodriguez,Phoenix,AZ
+CUST0149,Susan Thomas,Chicago,IL
+CUST0150,Linda Smith,Chicago,IL
+CUST0151,Linda Martinez,Denver,CO
+CUST0152,Joseph Martinez,Columbus,OH
+CUST0153,John Thomas,Denver,CO
+CUST0154,Susan Lopez,Charlotte,NC
+CUST0155,Susan Lopez,Dallas,TX
+CUST0156,David Brown,Houston,TX
+CUST0157,Linda Miller,New York,NY
+CUST0158,Patricia Gonzalez,Seattle,WA
+CUST0159,Jessica Wilson,Chicago,IL
+CUST0160,Richard Jones,Chicago,IL
+CUST0161,Michael Lopez,San Diego,CA
+CUST0162,William Miller,New York,NY
+CUST0163,Jennifer Brown,Dallas,TX
+CUST0164,Michael Anderson,Los Angeles,CA
+CUST0165,James Rodriguez,San Antonio,TX
+CUST0166,Michael Davis,San Jose,CA
+CUST0167,Elizabeth Davis,Dallas,TX
+CUST0168,John Martinez,Denver,CO
+CUST0169,Jessica Hernandez,San Antonio,TX
+CUST0170,James Garcia,Denver,CO
+CUST0171,Joseph Hernandez,New York,NY
+CUST0172,James Martinez,Los Angeles,CA
+CUST0173,Michael Martinez,Philadelphia,PA
+CUST0174,Jennifer Wilson,Seattle,WA
+CUST0175,Robert Lopez,San Francisco,CA
+CUST0176,Joseph Hernandez,Los Angeles,CA
+CUST0177,Jessica Wilson,Charlotte,NC
+CUST0178,Susan Brown,Houston,TX
+CUST0179,Joseph Garcia,New York,NY
+CUST0180,William Williams,Charlotte,NC
+CUST0181,Barbara Gonzalez,Los Angeles,CA
+CUST0182,Jessica Gonzalez,San Antonio,TX
+CUST0183,Jessica Davis,Indianapolis,IN
+CUST0184,James Anderson,Houston,TX
+CUST0185,Elizabeth Brown,San Francisco,CA
+CUST0186,James Garcia,Jacksonville,FL
+CUST0187,William Smith,San Antonio,TX
+CUST0188,David Martinez,Denver,CO
+CUST0189,Patricia Wilson,San Jose,CA
+CUST0190,Michael Brown,Los Angeles,CA
+CUST0191,James Hernandez,Houston,TX
+CUST0192,Patricia Hernandez,Indianapolis,IN
+CUST0193,Linda Lopez,Denver,CO
+CUST0194,William Martinez,Charlotte,NC
+CUST0195,David Rodriguez,Los Angeles,CA
+CUST0196,David Wilson,San Diego,CA
+CUST0197,Jessica Martinez,Dallas,TX
+CUST0198,William Rodriguez,Austin,TX
+CUST0199,David Anderson,San Jose,CA
+CUST0200,William Miller,Denver,CO
+CUST0184,James Anderson,Houston,TX
+CUST0058,John Garcia,Chicago,IL
+CUST0042,Jennifer Rodriguez,Indianapolis,IN
+CUST0068,Robert Anderson,Jacksonville,FL
+CUST0102,Linda Hernandez,New York,NY
+,Null ID Customer,Chicago,IL
+CUST0201,,Houston,TX
+CUST0202,John Doe,,
